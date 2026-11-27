@@ -1,5 +1,9 @@
 # Sniper Ketat — Pump.fun Bot Sprint
 
+[![make.fun bounty](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed.svg)](https://make.fun/c/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed)
+[![rank](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/zeetasw8-sketch/pump-fun-bot-sprint/rank.svg)](https://make.fun/c/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed)
+[![reward](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/zeetasw8-sketch/pump-fun-bot-sprint/reward.svg)](https://make.fun/c/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed)
+
 A tightened launch sniper for the `agent-fun/replay/v2` paper-trading
 harness. It trades pump.fun bonding curves on Solana, starting from 10 SOL
 of paper capital, and is scored on the 6-hour forward window the house
